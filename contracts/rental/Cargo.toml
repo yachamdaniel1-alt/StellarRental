@@ -1,0 +1,20 @@
+[package]
+name = "stellar-rental"
+version = "0.1.0"
+edition = "2021"
+authors = ["StellarRental Contributors"]
+description = "Decentralized P2P equipment rental with on-chain deposit escrow on Stellar Soroban"
+license = "MIT"
+repository = "https://github.com/Praisefotos1/stellar-rental"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+
+[features]
+testutils = ["soroban-sdk/testutils"]
